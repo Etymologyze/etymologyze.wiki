@@ -1,1 +1,1 @@
-Etymologyze (a made-up word consisting of the *real* word "etymology" and the Greek suffix "-ize" used to [turn nouns into verbs.](https://worldenglishblog.com/suffix-ize-and-ise/) strives to change the way we view the origins of the words we use, literally.
+Etymologyze (a made-up word consisting of the *real* word "etymology" and the Greek suffix "-ize" used to [turn nouns into verbs](https://worldenglishblog.com/suffix-ize-and-ise/) strives to change the way we view the origins of the words we use, literally.
